@@ -94,6 +94,7 @@ export default function HomePage() {
                 Where to Buy
               </a>
             </div>
+            <a href="#compare" className="mt-5 inline-block text-sm font-semibold text-[#694523] underline underline-offset-4">Compare lotions · Gereranya amavuta ↓</a>
           </div>
 
           <figure className="relative isolate mx-auto w-full max-w-[710px]">
@@ -193,6 +194,30 @@ export default function HomePage() {
               </a>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="compare" aria-labelledby="compare-title" className="scroll-mt-32 bg-[#fbf6ee] px-5 py-16 text-[#38241a] md:px-9 md:py-20">
+        <div className="mx-auto max-w-[1220px]">
+          <h2 id="compare-title" className="font-serif text-4xl tracking-[-0.035em] md:text-5xl">How to compare lotions</h2>
+          <p lang="rw" className="mt-2 font-serif text-2xl text-[#79502d]">Uko wagereranya BaBra n’andi mavuta</p>
+          <div className="mt-8 grid gap-8 md:grid-cols-3">
+            {[
+              ["Moisture", "Ubuhehere", "BaBra pairs glycerin with hyaluronic acid to help hold moisture at the skin’s surface. When comparing lotions, check how your skin feels several hours after application.", "Glycerin na hyaluronic acid biri muri BaBra bifasha uruhu kugumana ubuhehere. Nyuma y’amasaha make wisize, reba niba uruhu rugifite ubuhehere."],
+              ["Softness", "Uko uruhu rworoha", "Shea butter and jojoba oil help soften skin. Compare how easily each lotion spreads and whether your skin feels smooth or sticky after it settles.", "Amavuta ya karité n’aya jojoba afasha koroshya uruhu. Gereranya uko amavuta asigika n’niba uruhu rworoshye cyangwa rufatira nyuma yo kwisiga."],
+              ["Scent and feel", "Impumuro n’uko umerewe", "Try the same amount of each lotion on separate small areas. Notice the scent as it fades and how comfortable your skin feels. Check the label of your chosen edition for ingredients you avoid.", "Siga amavuta angana ku duce tubiri dutandukanye tw’uruhu. Gereranya impumuro uko igenda igabanuka n’uko wumva umerewe. Soma ku icupa urebe niba harimo ibyo wirinda."]
+            ].map(([title, rw, en, description]) => (
+              <article key={title} className="border-t border-[#ba9b7a] pt-5">
+                <h3 className="font-serif text-3xl">{title}</h3>
+                <p className="mt-3 leading-7">{en}</p>
+                <div lang="rw" className="mt-5 text-[#634b3a]">
+                  <h4 className="font-serif text-2xl">{rw}</h4>
+                  <p className="mt-2 leading-7">{description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <a href="/ingredients" className="mt-8 inline-block font-semibold underline underline-offset-4">Explore BaBra ingredients · Menya ibigize BaBra →</a>
         </div>
       </section>
 
